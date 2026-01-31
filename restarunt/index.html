@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slice cafe | Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">🍴 slice cafe</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Filter Buttons -->
+    <section class="filters">
+        <button class="active" onclick="filterMenu('all')">All</button>
+        <button onclick="filterMenu('starters')">Starters</button>
+        <button onclick="filterMenu('main')">Main Course</button>
+        <button onclick="filterMenu('desserts')">Desserts</button>
+        <button onclick="filterMenu('beverages')">Beverages</button>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu">
+
+        <!-- Starters -->
+        <div class="menu-item starters">
+            <img src="images/garlic-bread.jpg" alt="Garlic Bread">
+            <h3>Garlic Bread</h3>
+            <p>Freshly baked bread with garlic butter</p>
+            <span>199/-</span>
+            <button onclick="addToCart('Garlic Bread', 199)">Add</button>
+        </div>
+
+        <div class="menu-item starters">
+            <img src="images/chicken-wings.jpg" alt="Chicken Wings">
+            <h3>Chicken Wings</h3>
+            <p>Spicy grilled chicken wings</p>
+            <span>399/-</span>
+            <button onclick="addToCart('Chicken Wings', 399)">Add</button>
+        </div>
+
+        <!-- Main Course -->
+        <div class="menu-item main">
+            <img src="images/pizza.jpg" alt="Pizza">
+            <h3>Margherita Pizza</h3>
+            <p>Classic pizza with fresh mozzarella</p>
+            <span>299/-</span>
+            <button onclick="addToCart('Pizza', 299)">Add</button>
+        </div>
+
+        <div class="menu-item main">
+            <img src="images/butter-chicken.jpg" alt="Butter Chicken">
+            <h3>Butter Chicken</h3>
+            <p>Creamy tomato gravy with tender chicken</p>
+            <span>199/-</span>
+            <button onclick="addToCart('Butter Chicken', 199)">Add</button>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-item desserts">
+            <img src="images/lava-cake.jpg" alt="Lava Cake">
+            <h3>Chocolate Lava Cake</h3>
+            <p>Warm cake with molten chocolate</p>
+            <span>99/-</span>
+            <button onclick="addToCart('Lava Cake', 99)">Add</button>
+        </div>
+
+        <div class="menu-item desserts">
+            <img src="images/ice-cream.jpg" alt="Ice Cream">
+            <h3>Ice Cream Sundae</h3>
+            <p>Vanilla ice cream with chocolate sauce</p>
+            <span>149/-</span>
+            <button onclick="addToCart('Ice Cream', 149)">Add</button>
+        </div>
+
+        <!-- Beverages -->
+        <div class="menu-item beverages">
+            <img src="images/lime-soda.jpg" alt="Lime Soda">
+            <h3>Fresh Lime Soda</h3>
+            <p>Refreshing lemon drink</p>
+            <span>29/-</span>
+            <button onclick="addToCart('Lime Soda', 29)">Add</button>
+        </div>
+
+        <div class="menu-item beverages">
+            <img src="images/iced-coffee.jpg" alt="Iced Coffee">
+            <h3>Iced Coffee</h3>
+            <p>Chilled coffee with milk</p>
+            <span>95/-</span>
+            <button onclick="addToCart('Iced Coffee', 95)">Add</button>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>📍 Hyderabad, India</p>
+        <p>📞 +91 9676932321</p>
+        <p>© 2026 slice cafe. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
